@@ -1,0 +1,46 @@
+userAccounts {
+    display: block;
+    font-family: Arial, sans-serif;
+    background-color: #f9fafb;
+    padding: 20px;
+}
+
+user {
+    display: block;
+    background-color: white;
+    border: 2px solid #16a34a;
+    border-radius: 8px;
+    margin: 15px;
+    padding: 15px;
+}
+
+userId, username, passwordEncrypted, email {
+    display: block;
+    margin: 6px;
+    font-size: 18px;
+}
+
+username {
+    font-weight: bold;
+    color: #15803d;
+    font-size: 22px;
+}
+
+purchaseHistory {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #ecfdf5;
+}
+
+purchase {
+    display: block;
+    border: 1px solid #22c55e;
+    margin: 8px;
+    padding: 8px;
+}
+
+bookId, bookTitle, purchaseDate, amount {
+    display: block;
+    margin: 4px;
+}

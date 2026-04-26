@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+
+<userAccounts>
+
+    <user>
+        <userId>U101</userId>
+        <username>nandini</username>
+        <passwordEncrypted>*******</passwordEncrypted>
+        <email>nandini@example.com</email>
+
+        <purchaseHistory>
+            <purchase>
+                <bookId>B101</bookId>
+                <bookTitle>Java Programming</bookTitle>
+                <purchaseDate>2026-04-20</purchaseDate>
+                <amount>550</amount>
+            </purchase>
+
+            <purchase>
+                <bookId>B102</bookId>
+                <bookTitle>DBMS</bookTitle>
+                <purchaseDate>2026-04-22</purchaseDate>
+                <amount>620</amount>
+            </purchase>
+
+
+        </purchaseHistory>
+    </user>
+
+    <user>
+        <userId>U102</userId>
+        <username>student123</username>
+        <passwordEncrypted>*******</passwordEncrypted>
+        <email>student123@gmail.com</email>
+
+        <purchaseHistory>
+            <purchase>
+                <bookId>B103</bookId>
+                <bookTitle>Operating Systems</bookTitle>
+                <purchaseDate>2026-04-25</purchaseDate>
+                <amount>750</amount>
+            </purchase>
+        </purchaseHistory>
+    </user>
+
+
+    <user>
+        <userId>U102</userId>
+        <username>student123</username>
+        <passwordEncrypted>*******</passwordEncrypted>
+        <email>student123@gmail.com</email>
+
+        <purchaseHistory>
+            <purchase>
+                <bookId>B103</bookId>
+                <bookTitle>Operating Systems</bookTitle>
+                <purchaseDate>2026-04-25</purchaseDate>
+                <amount>750</amount>
+            </purchase>
+        </purchaseHistory>
+    </user>
+
+    <user>
+        <userId>U102</userId>
+        <username>student123</username>
+        <passwordEncrypted>*******</passwordEncrypted>
+        <email>student123@gmail.com</email>
+
+        <purchaseHistory>
+            <purchase>
+                <bookId>B103</bookId>
+                <bookTitle>Operating Systems</bookTitle>
+                <purchaseDate>2026-04-25</purchaseDate>
+                <amount>750</amount>
+            </purchase>
+        </purchaseHistory>
+    </user>
+</userAccounts>
