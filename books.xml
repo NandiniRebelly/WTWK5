@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<bookCatalog>
+
+    <book>
+        <bookId>B101</bookId>
+        <title>Java Programming</title>
+        <author>Herbert Schildt</author>
+        <genre>Programming</genre>
+        <price>550</price>
+        <availability>Available</availability>
+    </book>
+
+    <book>
+        <bookId>B102</bookId>
+        <title>Database Management Systems</title>
+        <author>Raghu Ramakrishnan</author>
+        <genre>Database</genre>
+        <price>620</price>
+        <availability>Available</availability>
+    </book>
+
+    <book>
+        <bookId>B103</bookId>
+        <title>Operating System Concepts</title>
+        <author>Abraham Silberschatz</author>
+        <genre>OS</genre>
+        <price>750</price>
+        <availability>Out of Stock</availability>
+    </book>
+
+    <book>
+        <bookId>B104</bookId>
+        <title>Ugly Love</title>
+        <author>Collen Hoover</author>
+        <genre>Fiction</genre>
+        <price>350</price>
+        <availability>Out of Stock</availability>
+    </book>
+
+
+    <book>
+        <bookId>B105</bookId>
+        <title>The song of Achilles</title>
+        <author>John Vales</author>
+        <genre>Fantasy</genre>
+        <price>450</price>
+        <availability>Out of Stock</availability>
+    </book>
+
+    <book>
+        <bookId>B106</bookId>
+        <title>HarryPotter</title>
+        <author>JK Rowling</author>
+        <genre>Fiction</genre>
+        <price>450</price>
+        <availability>Out of Stock</availability>
+    </book>
+
+    
+
+</bookCatalog>
